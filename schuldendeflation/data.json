@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T16:56:02+00:00",
+  "updated_at": "2026-11-30T21:24:31+00:00",
   "timezone": "Europe/Berlin",
   "records": [
     {
@@ -16501,6 +16501,66 @@
         "VIXCLS": "The read operation timed out",
         "DFII10": "The read operation timed out",
         "WALCL": "The read operation timed out"
+      },
+      "phase": "unvollstaendig",
+      "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
+    },
+    {
+      "date": "2026-11-30",
+      "collected_at": "2026-11-30T21:24:31+00:00",
+      "score": null,
+      "coverage": 0,
+      "inputs": {
+        "us_hy": null,
+        "eu_hy": null,
+        "vix": null,
+        "funding": null,
+        "drawdown": null,
+        "stlfsi": null
+      },
+      "points": {
+        "us_hy": null,
+        "eu_hy": null,
+        "vix": null,
+        "funding": null,
+        "drawdown": null,
+        "stlfsi": null
+      },
+      "metrics": {
+        "BAMLH0A0HYM2": null,
+        "BAMLHE00EHYIOAS": null,
+        "VIXCLS": null,
+        "SOFR": null,
+        "IORB": null,
+        "SP500": null,
+        "STLFSI4": null,
+        "DFII10": null,
+        "WALCL": null
+      },
+      "assets": {
+        "GOLD": {
+          "value": 3654.77,
+          "observed_at": "2026-11-30T21:24:30Z",
+          "observation_kind": "Spot-Momentaufnahme, kein offizieller Schlusskurs",
+          "url": "https://api.gold-api.com/price/XAU"
+        },
+        "VNQ": {
+          "value": 95.07,
+          "observed_at": "2026-11-30",
+          "observation_kind": "ETF-Tagesschlusskurs, Immobilienaktien-Proxy",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ?range=1mo&interval=1d"
+        }
+      },
+      "errors": {
+        "SOFR": "The read operation timed out",
+        "BAMLH0A0HYM2": "The read operation timed out",
+        "BAMLHE00EHYIOAS": "The read operation timed out",
+        "VIXCLS": "The read operation timed out",
+        "SP500": "The read operation timed out",
+        "STLFSI4": "The read operation timed out",
+        "IORB": "The read operation timed out",
+        "WALCL": "The read operation timed out",
+        "DFII10": "The read operation timed out"
       },
       "phase": "unvollstaendig",
       "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
