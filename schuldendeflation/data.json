@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T23:26:43+00:00",
+  "updated_at": "2026-12-11T01:32:38+00:00",
   "timezone": "Europe/Berlin",
   "records": [
     {
@@ -17041,6 +17041,66 @@
         "VIXCLS": "The read operation timed out",
         "DFII10": "The read operation timed out",
         "WALCL": "The read operation timed out"
+      },
+      "phase": "unvollstaendig",
+      "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
+    },
+    {
+      "date": "2026-12-11",
+      "collected_at": "2026-12-11T01:32:38+00:00",
+      "score": null,
+      "coverage": 0,
+      "inputs": {
+        "us_hy": null,
+        "eu_hy": null,
+        "vix": null,
+        "funding": null,
+        "drawdown": null,
+        "stlfsi": null
+      },
+      "points": {
+        "us_hy": null,
+        "eu_hy": null,
+        "vix": null,
+        "funding": null,
+        "drawdown": null,
+        "stlfsi": null
+      },
+      "metrics": {
+        "BAMLH0A0HYM2": null,
+        "BAMLHE00EHYIOAS": null,
+        "VIXCLS": null,
+        "SOFR": null,
+        "IORB": null,
+        "SP500": null,
+        "STLFSI4": null,
+        "DFII10": null,
+        "WALCL": null
+      },
+      "assets": {
+        "GOLD": {
+          "value": 3673.18,
+          "observed_at": "2026-12-11T01:32:53Z",
+          "observation_kind": "Spot-Momentaufnahme, kein offizieller Schlusskurs",
+          "url": "https://api.gold-api.com/price/XAU"
+        },
+        "VNQ": {
+          "value": 96.28,
+          "observed_at": "2026-12-09",
+          "observation_kind": "ETF-Tagesschlusskurs, Immobilienaktien-Proxy",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ?range=1mo&interval=1d"
+        }
+      },
+      "errors": {
+        "SP500": "The read operation timed out",
+        "BAMLHE00EHYIOAS": "The read operation timed out",
+        "VIXCLS": "The read operation timed out",
+        "BAMLH0A0HYM2": "The read operation timed out",
+        "STLFSI4": "The read operation timed out",
+        "SOFR": "The read operation timed out",
+        "IORB": "The read operation timed out",
+        "WALCL": "The read operation timed out",
+        "DFII10": "The read operation timed out"
       },
       "phase": "unvollstaendig",
       "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
