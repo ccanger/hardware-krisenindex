@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T03:43:16+00:00",
+  "updated_at": "2026-12-16T18:56:23+00:00",
   "timezone": "Europe/Berlin",
   "records": [
     {
@@ -17535,16 +17535,16 @@
     },
     {
       "date": "2026-12-16",
-      "collected_at": "2026-12-16T03:43:16+00:00",
+      "collected_at": "2026-12-16T18:56:23+00:00",
       "score": 20.0,
       "coverage": 6,
       "inputs": {
-        "us_hy": 3.85,
-        "eu_hy": 3.66,
-        "vix": 24.61,
-        "funding": -0.01,
+        "us_hy": 3.91,
+        "eu_hy": 3.67,
+        "vix": 25.4,
+        "funding": 0.05,
         "drawdown": 11.83627,
-        "stlfsi": -0.4519
+        "stlfsi": -0.2243
       },
       "points": {
         "us_hy": 10,
@@ -17556,23 +17556,23 @@
       },
       "metrics": {
         "BAMLH0A0HYM2": {
-          "date": "2026-12-14",
-          "value": 3.85,
+          "date": "2026-12-15",
+          "value": 3.91,
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2025-01-01"
         },
         "BAMLHE00EHYIOAS": {
-          "date": "2026-12-14",
-          "value": 3.66,
+          "date": "2026-12-15",
+          "value": 3.67,
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLHE00EHYIOAS&cosd=2025-01-01"
         },
         "VIXCLS": {
-          "date": "2026-12-14",
-          "value": 24.61,
+          "date": "2026-12-15",
+          "value": 25.4,
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2025-01-01"
         },
         "SOFR": {
-          "date": "2026-12-14",
-          "value": 4.14,
+          "date": "2026-12-15",
+          "value": 4.2,
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2025-01-01"
         },
         "IORB": {
@@ -17586,8 +17586,8 @@
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2025-01-01"
         },
         "STLFSI4": {
-          "date": "2026-12-04",
-          "value": -0.4519,
+          "date": "2026-12-11",
+          "value": -0.2243,
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2025-01-01"
         },
         "DFII10": {
@@ -17601,8 +17601,8 @@
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2025-01-01"
         },
         "SOFR_MINUS_IORB": {
-          "value": -0.01,
-          "date": "2026-12-14",
+          "value": 0.05,
+          "date": "2026-12-15",
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2025-01-01"
         },
         "SP500_DRAWDOWN": {
@@ -17618,14 +17618,14 @@
       },
       "assets": {
         "GOLD": {
-          "value": 3683.39,
-          "observed_at": "2026-12-16T03:43:04Z",
+          "value": 3635.84,
+          "observed_at": "2026-12-16T18:56:05Z",
           "observation_kind": "Spot-Momentaufnahme, kein offizieller Schlusskurs",
           "url": "https://api.gold-api.com/price/XAU"
         },
         "VNQ": {
-          "value": 94.82,
-          "observed_at": "2026-12-14",
+          "value": 94.74,
+          "observed_at": "2026-12-16",
           "observation_kind": "ETF-Tagesschlusskurs, Immobilienaktien-Proxy",
           "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ?range=1mo&interval=1d"
         },

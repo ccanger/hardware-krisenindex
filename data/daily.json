@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:43:16.064125+00:00",
+  "updated_at": "2026-12-16T18:56:23.228459+00:00",
   "method": "Separater 10-SKU-Anschlussindex: HKI=331.6*(.4*R_RAM+.3*R_SSD+.2*R_GPU+.1*R_HDD)",
   "entries": [
     {
@@ -7264,7 +7264,7 @@
     },
     {
       "date": "2026-12-16",
-      "hki": 494.45,
+      "hki": 491.96,
       "complete": true,
       "coverage": {
         "ram": {
@@ -7285,9 +7285,9 @@
         }
       },
       "relative_groups": {
-        "ram": 1.596294039499274,
-        "ssd": 1.4459002229654403,
-        "gpu": 1.4072934069069014,
+        "ram": 1.5703164187690033,
+        "ssd": 1.4458835005574135,
+        "gpu": 1.421692254999054,
         "hdd": 1.3735318691811886
       },
       "offers": [
@@ -7300,18 +7300,18 @@
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "ram64",
-          "price_eur": 1399.75,
-          "merchant": "Jacob Elektronik GmbH",
+          "price_eur": 1355.64,
+          "merchant": "Proshop a/s",
           "source_url": "https://geizhals.de/a2876917.html",
           "sku": "KF560C36BBEK2-64",
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "ssd1",
@@ -7322,18 +7322,18 @@
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "ssd2",
-          "price_eur": 433.59,
+          "price_eur": 433.58,
           "merchant": "Jacob Elektronik GmbH",
           "source_url": "https://geizhals.de/a2795958.html",
           "sku": "MZ-V9P2T0BW",
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "rtx5070",
@@ -7344,18 +7344,18 @@
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "rtx5080",
-          "price_eur": 1969.0,
+          "price_eur": 2049.0,
           "merchant": "Cyberport SE",
           "source_url": "https://geizhals.de/a3417008.html",
           "sku": "ZT-B50800D2-10P",
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "rtx5090",
@@ -7366,7 +7366,7 @@
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "rx9070xt",
@@ -7377,7 +7377,7 @@
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "hdd8",
@@ -7388,7 +7388,7 @@
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         },
         {
           "id": "hdd18",
@@ -7399,7 +7399,7 @@
           "checked_date": "2026-12-16",
           "in_stock": true,
           "new_condition": true,
-          "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+          "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
         }
       ],
       "quality": "api_filtered",

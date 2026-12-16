@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "provider": "scrappa_geizhals_product",
-  "retrieved_at": "2026-12-16T03:43:01.153311+00:00",
+  "retrieved_at": "2026-12-16T18:56:06.112490+00:00",
   "offers": [
     {
       "id": "ram32",
@@ -12,18 +12,18 @@
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "ram64",
-      "price_eur": 1399.75,
-      "merchant": "Jacob Elektronik GmbH",
+      "price_eur": 1355.64,
+      "merchant": "Proshop a/s",
       "source_url": "https://geizhals.de/a2876917.html",
       "sku": "KF560C36BBEK2-64",
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "ssd1",
@@ -34,18 +34,18 @@
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "ssd2",
-      "price_eur": 433.59,
+      "price_eur": 433.58,
       "merchant": "Jacob Elektronik GmbH",
       "source_url": "https://geizhals.de/a2795958.html",
       "sku": "MZ-V9P2T0BW",
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "rtx5070",
@@ -56,18 +56,18 @@
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "rtx5080",
-      "price_eur": 1969.0,
+      "price_eur": 2049.0,
       "merchant": "Cyberport SE",
       "source_url": "https://geizhals.de/a3417008.html",
       "sku": "ZT-B50800D2-10P",
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "rtx5090",
@@ -78,7 +78,7 @@
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "rx9070xt",
@@ -89,7 +89,7 @@
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "hdd8",
@@ -100,7 +100,7 @@
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     },
     {
       "id": "hdd18",
@@ -111,7 +111,7 @@
       "checked_date": "2026-12-16",
       "in_stock": true,
       "new_condition": true,
-      "api_retrieved_at": "2026-12-16T03:43:01.153311+00:00"
+      "api_retrieved_at": "2026-12-16T18:56:06.112490+00:00"
     }
   ],
   "problems": []
