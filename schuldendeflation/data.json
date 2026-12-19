@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T14:59:46+00:00",
+  "updated_at": "2026-12-19T14:08:19+00:00",
   "timezone": "Europe/Berlin",
   "records": [
     {
@@ -17852,6 +17852,86 @@
       },
       "errors": {},
       "phase": "angespannt",
+      "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
+    },
+    {
+      "date": "2026-12-19",
+      "collected_at": "2026-12-19T14:08:19+00:00",
+      "score": null,
+      "coverage": 2,
+      "inputs": {
+        "us_hy": null,
+        "eu_hy": 3.65,
+        "vix": null,
+        "funding": null,
+        "drawdown": 7.95927,
+        "stlfsi": null
+      },
+      "points": {
+        "us_hy": null,
+        "eu_hy": 0,
+        "vix": null,
+        "funding": null,
+        "drawdown": 0,
+        "stlfsi": null
+      },
+      "metrics": {
+        "BAMLH0A0HYM2": null,
+        "BAMLHE00EHYIOAS": {
+          "date": "2026-12-17",
+          "value": 3.65,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLHE00EHYIOAS&cosd=2025-01-01"
+        },
+        "VIXCLS": null,
+        "SOFR": {
+          "date": "2026-12-17",
+          "value": 4.17,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2025-01-01"
+        },
+        "IORB": null,
+        "SP500": {
+          "date": "2026-12-17",
+          "value": 7196.6,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2025-01-01"
+        },
+        "STLFSI4": null,
+        "DFII10": null,
+        "WALCL": null,
+        "SP500_DRAWDOWN": {
+          "value": 7.95927,
+          "date": "2026-12-17",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2025-01-01"
+        }
+      },
+      "assets": {
+        "GOLD": {
+          "value": 3657.75,
+          "observed_at": "2026-12-19T14:08:11Z",
+          "observation_kind": "Spot-Momentaufnahme, kein offizieller Schlusskurs",
+          "url": "https://api.gold-api.com/price/XAU"
+        },
+        "VNQ": {
+          "value": 95.96,
+          "observed_at": "2026-12-18",
+          "observation_kind": "ETF-Tagesschlusskurs, Immobilienaktien-Proxy",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ?range=1mo&interval=1d"
+        },
+        "SP500": {
+          "value": 7196.6,
+          "observed_at": "2026-12-17",
+          "observation_kind": "US-Indexschlusskurs",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2025-01-01"
+        }
+      },
+      "errors": {
+        "BAMLH0A0HYM2": "HTTP Error 403: Forbidden",
+        "STLFSI4": "HTTP Error 403: Forbidden",
+        "VIXCLS": "HTTP Error 403: Forbidden",
+        "IORB": "HTTP Error 403: Forbidden",
+        "WALCL": "HTTP Error 403: Forbidden",
+        "DFII10": "HTTP Error 403: Forbidden"
+      },
+      "phase": "unvollstaendig",
       "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
     }
   ],
