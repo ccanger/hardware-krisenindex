@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T14:08:19+00:00",
+  "updated_at": "2026-12-20T14:31:30+00:00",
   "timezone": "Europe/Berlin",
   "records": [
     {
@@ -17929,6 +17929,83 @@
         "VIXCLS": "HTTP Error 403: Forbidden",
         "IORB": "HTTP Error 403: Forbidden",
         "WALCL": "HTTP Error 403: Forbidden",
+        "DFII10": "HTTP Error 403: Forbidden"
+      },
+      "phase": "unvollstaendig",
+      "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
+    },
+    {
+      "date": "2026-12-20",
+      "collected_at": "2026-12-20T14:31:30+00:00",
+      "score": null,
+      "coverage": 2,
+      "inputs": {
+        "us_hy": null,
+        "eu_hy": null,
+        "vix": 20.38,
+        "funding": null,
+        "drawdown": null,
+        "stlfsi": -0.2243
+      },
+      "points": {
+        "us_hy": null,
+        "eu_hy": null,
+        "vix": 5,
+        "funding": null,
+        "drawdown": null,
+        "stlfsi": 0
+      },
+      "metrics": {
+        "BAMLH0A0HYM2": null,
+        "BAMLHE00EHYIOAS": null,
+        "VIXCLS": {
+          "date": "2026-12-17",
+          "value": 20.38,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2025-01-01"
+        },
+        "SOFR": null,
+        "IORB": {
+          "date": "2026-12-20",
+          "value": 4.15,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2025-01-01"
+        },
+        "SP500": null,
+        "STLFSI4": {
+          "date": "2026-12-11",
+          "value": -0.2243,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2025-01-01"
+        },
+        "DFII10": null,
+        "WALCL": {
+          "date": "2026-12-16",
+          "value": 6749679.0,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2025-01-01"
+        },
+        "FED_4W_MILLION_USD": {
+          "value": 8227.0,
+          "date": "2026-12-16",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2025-01-01"
+        }
+      },
+      "assets": {
+        "GOLD": {
+          "value": 3657.75,
+          "observed_at": "2026-12-20T14:31:01Z",
+          "observation_kind": "Spot-Momentaufnahme, kein offizieller Schlusskurs",
+          "url": "https://api.gold-api.com/price/XAU"
+        },
+        "VNQ": {
+          "value": 95.96,
+          "observed_at": "2026-12-18",
+          "observation_kind": "ETF-Tagesschlusskurs, Immobilienaktien-Proxy",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ?range=1mo&interval=1d"
+        }
+      },
+      "errors": {
+        "SOFR": "HTTP Error 403: Forbidden",
+        "BAMLH0A0HYM2": "HTTP Error 403: Forbidden",
+        "SP500": "HTTP Error 403: Forbidden",
+        "BAMLHE00EHYIOAS": "HTTP Error 403: Forbidden",
         "DFII10": "HTTP Error 403: Forbidden"
       },
       "phase": "unvollstaendig",
