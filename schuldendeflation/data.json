@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T14:31:30+00:00",
+  "updated_at": "2026-12-21T17:54:02+00:00",
   "timezone": "Europe/Berlin",
   "records": [
     {
@@ -18007,6 +18007,77 @@
         "SP500": "HTTP Error 403: Forbidden",
         "BAMLHE00EHYIOAS": "HTTP Error 403: Forbidden",
         "DFII10": "HTTP Error 403: Forbidden"
+      },
+      "phase": "unvollstaendig",
+      "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
+    },
+    {
+      "date": "2026-12-21",
+      "collected_at": "2026-12-21T17:54:02+00:00",
+      "score": null,
+      "coverage": 1,
+      "inputs": {
+        "us_hy": null,
+        "eu_hy": null,
+        "vix": null,
+        "funding": 0.03,
+        "drawdown": null,
+        "stlfsi": null
+      },
+      "points": {
+        "us_hy": null,
+        "eu_hy": null,
+        "vix": null,
+        "funding": 0,
+        "drawdown": null,
+        "stlfsi": null
+      },
+      "metrics": {
+        "BAMLH0A0HYM2": null,
+        "BAMLHE00EHYIOAS": null,
+        "VIXCLS": null,
+        "SOFR": {
+          "date": "2026-12-18",
+          "value": 4.18,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2025-01-01"
+        },
+        "IORB": {
+          "date": "2026-12-21",
+          "value": 4.15,
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2025-01-01"
+        },
+        "SP500": null,
+        "STLFSI4": null,
+        "DFII10": null,
+        "WALCL": null,
+        "SOFR_MINUS_IORB": {
+          "value": 0.03,
+          "date": "2026-12-18",
+          "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2025-01-01"
+        }
+      },
+      "assets": {
+        "GOLD": {
+          "value": 3623.9,
+          "observed_at": "2026-12-21T17:53:34Z",
+          "observation_kind": "Spot-Momentaufnahme, kein offizieller Schlusskurs",
+          "url": "https://api.gold-api.com/price/XAU"
+        },
+        "VNQ": {
+          "value": 95.486,
+          "observed_at": "2026-12-21",
+          "observation_kind": "ETF-Tagesschlusskurs, Immobilienaktien-Proxy",
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ?range=1mo&interval=1d"
+        }
+      },
+      "errors": {
+        "VIXCLS": "HTTP Error 403: Forbidden",
+        "BAMLH0A0HYM2": "HTTP Error 403: Forbidden",
+        "STLFSI4": "HTTP Error 403: Forbidden",
+        "BAMLHE00EHYIOAS": "HTTP Error 403: Forbidden",
+        "SP500": "HTTP Error 403: Forbidden",
+        "DFII10": "HTTP Error 403: Forbidden",
+        "WALCL": "HTTP Error 403: Forbidden"
       },
       "phase": "unvollstaendig",
       "method": "Heuristischer Marktstress, keine Krisenprognose; fehlende Komponenten NICHT null."
